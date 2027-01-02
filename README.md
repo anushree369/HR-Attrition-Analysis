@@ -22,6 +22,6 @@ Why do employees leave, and what can HR do about it?
 These are patterns, not proven causes.
 
 ## Dashboard
-![Overview](Screenshot%202027-01-01%20141754.png)
-![At-risk employees](Screenshot%202027-01-01%20141919.png)
+![Overview](Screenshot%202027-01-01%20144024.png)
+![At-risk employees](Screenshot%202027-01-01%20144042.png)
 ![Recommendations](Screenshot%202027-01-01%20142035.png)
